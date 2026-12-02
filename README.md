@@ -66,7 +66,7 @@ fun_fact: je fais de l'électronique et je suis un coureur régulier
 
 | Projet | Ce que j'ai fait | Stack |
 |---|---|---|
-| [Lali-Pochy-Projet-Arduino-PEIP2](https://github.com/MiiiZar/Lali-Pochy-Projet-Arduino-PEIP2) | Voiture pilotée à distance : quatre roues et trappes motorisées, démos de conduite et de livraison (PEIP2, binôme) | Arduino |
+| **Voiture Arduino** | Voiture pilotée à distance : quatre roues et trappes motorisées, démos de conduite et de livraison (PEIP2, binôme) | Arduino · C++ |
 | **Yowl** | Démarche produit complète (recherche, personas, parcours, wireframes, maquettes, pitch), puis MVP avec chat en temps réel | Next.js · FastAPI · Socket.IO |
 | **Écoscore** | Hackathon : score écologique de A à E pour chaque commune française, à partir de données publiques | HTML · CSS · JavaScript |
 
@@ -79,7 +79,7 @@ fun_fact: je fais de l'électronique et je suis un coureur régulier
 | Bootcamp data (9 jours) | JSON, CSV, SQLite, visualisation et cartes, API Flask, scraping, classification | pandas · Flask · BeautifulSoup · scikit-learn |
 | Bootcamp POO (10 jours) | Héritage, interfaces, exceptions, design patterns, annotations et mini-framework de tests | Java |
 
-<sub>Les projets sans lien sont privés (dépôts Epitech ou personnels) : je peux les présenter en entretien.</sub>
+<sub>Les projets sans lien sont privés (dépôts Epitech ou personnels).</sub>
 
 ### `> cat experiences`
 
@@ -92,7 +92,7 @@ fun_fact: je fais de l'électronique et je suis un coureur régulier
 ### `> stack --list`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,python,java,js,ts,php,html,css,nodejs,express,react,nextjs,tailwind,fastapi,flask,postgres,mysql,prisma,sklearn,docker,git,grafana,prometheus,electron,threejs,blender,arduino&perline=15&theme=dark" alt="Linux, Kali, Bash, Python, Java, JavaScript, TypeScript, PHP, HTML, CSS, Node.js, Express, React, Next.js, Tailwind, FastAPI, Flask, PostgreSQL, MySQL, Prisma, scikit-learn, Docker, Git, Grafana, Prometheus, Electron, three.js, Blender, Arduino" />
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash,python,java,js,ts,php,html,css,nodejs,express,react,nextjs,tailwind,fastapi,flask,postgres,mysql,prisma,sklearn,docker,git,grafana,prometheus,electron,threejs,blender,arduino,cpp&perline=15&theme=dark" alt="Linux, Kali, Bash, Python, Java, JavaScript, TypeScript, PHP, HTML, CSS, Node.js, Express, React, Next.js, Tailwind, FastAPI, Flask, PostgreSQL, MySQL, Prisma, scikit-learn, Docker, Git, Grafana, Prometheus, Electron, three.js, Blender, Arduino, C++" />
 </p>
 
 **Outils sécu :** Nmap · Burp Suite · Gobuster · Wireshark · Metasploit · John the Ripper · Wazuh · Exegol
