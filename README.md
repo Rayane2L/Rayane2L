@@ -25,36 +25,61 @@ searching: stage et alternance en cybersécurité, autour de Nice (ou remote)
 fun_fact: je fais de l'électronique et je suis un coureur régulier
 ```
 
-### `> ls ./cyber --featured`
+### `> ls ./cyber`
 
 | Projet | Ce que j'ai fait | Stack |
 |---|---|---|
+| **SentinelX** | Supervision et détection d'attaques sur une app de tickets (Epitech, binôme). Mon rôle : volet cyber (Wazuh, règles de détection, plans d'attaque, runbooks, qualification d'alertes) | Wazuh · Docker · Prometheus · Grafana |
+| **Atheris CTF** | Ma plateforme CTF : chaque challenge est un système infecté par un serpent, chaque flag son antidote. 13 challenges (crypto, forensic, réseau, web, Linux), Argon2id, déploiement durci (HTTPS, en-têtes, réseaux séparés, conteneurs bornés) | Next.js · TypeScript · PostgreSQL · Prisma · Docker · Caddy |
 | [exegol-ctf-writeups](https://github.com/Rayane2L/exegol-ctf-writeups) | Write-ups de 12 machines Boot2Root du CTF Exegol (Epitech) : reconnaissance, exploitation, élévation de privilèges | Exegol · Nmap · Gobuster · Python |
 | [owasp-juice-shop-writeups](https://github.com/Rayane2L/owasp-juice-shop-writeups) | 45 challenges OWASP Juice Shop : Broken Access Control, Injection, XSS, XXE, JWT… avec méthodologie et remédiation | Burp Suite |
-| **SentinelX** | Supervision et détection d'attaques sur une app de tickets (binôme). Mon rôle : volet cyber (Wazuh, règles de détection, plans d'attaque, runbooks, qualification d'alertes) | Wazuh · Docker · Prometheus · Grafana |
-| **Codename** | Durcissement d'un agent LLM et boîte à outils de prompt injection | Ollama · Python |
-| [hackthebox](https://github.com/Rayane2L/hackthebox) | Write-ups de machines retired | Markdown |
+| **Needle in a Haystack** | Enquête OSINT passive menée comme une mission client (Epitech) : journal de bord, registre de preuves, hypothèses concurrentes (ACH), mindmap, rapport | OSINT · Python · Obsidian |
+| **OSINT Bootstrap** | Audit d'empreinte numérique d'un camarade, avec son consentement, et auto-audit (Epitech, binôme) ; challenges de géolocalisation | OSINT |
+| **Codename** | Durcissement d'un agent LLM et boîte à outils de prompt injection (Epitech) | Ollama · Python |
 
-### `> ls ./epitech`
+### `> ls ./ia-data`
 
 | Projet | Ce que j'ai fait | Stack |
 |---|---|---|
-| **Jobryx** | Moteur de recherche d'emploi tech. Mon rôle : backend et sécurité (JWT, RBAC, base de données) | TypeScript · Node.js · Docker |
-| **Persona** | Newsletter personnalisée pilotée par un chatbot | n8n · IA générative |
-| **TARDIS** | Analyse et prédiction des retards SNCF (Random Forest) + dashboard | Python · pandas · scikit-learn |
-| **Mog Games** | Launcher et jeux 2D en Java orienté objet | Java |
-| **eTodo** | Application fullstack de gestion de tâches | Node.js · Express · MySQL · Docker |
-| **ELIZA** | Bot Discord coach fitness propulsé par un LLM local | Python · Ollama |
-| **Bookworm** | Moteur NLP qui transforme des livres en fiches pour éditeurs | Python |
+| **Persona** | Newsletter personnalisée sans interface : un chatbot apprend les sujets de l'utilisateur, un LLM résume l'actualité, envoi par e-mail ou Discord ; authentification, RGPD | n8n · IA générative |
+| **ELIZA** | Bot Discord coach fitness et nutrition avec un LLM local | Python · Ollama |
+| **Bookworm** | Moteur NLP : livres du Projet Gutenberg vers fiches pour éditeurs (mots-clés, entités nommées, résumé, livres similaires) | Python |
+| **TARDIS** | Analyse et prédiction des retards SNCF (Random Forest) + dashboard | Python · pandas · scikit-learn · Streamlit |
+| **NextBuy** | Analyse des commandes Instacart : insights métier et modèles prédictifs | Python · pandas · scikit-learn · Jupyter |
+| **Chatbot IA** | Chatbot personnalisé (stage Air France, 2023) | API OpenAI |
 
-<sub>SentinelX, Codename et les repos Epitech sont privés : je peux les présenter en entretien.</sub>
+### `> ls ./dev`
 
-### `> ls ./perso`
-
-| Projet | Description | Stack |
+| Projet | Ce que j'ai fait | Stack |
 |---|---|---|
+| **Jobryx** | Moteur de recherche d'emploi tech : agrégation d'offres, extraction des compétences par IA, recherche en langage naturel. Mon rôle : backend et sécurité (JWT, RBAC, base de données) | TypeScript · Node.js · React · PostgreSQL · Prisma · Docker |
+| **Mog Games** | Launcher commun et jeux 2D en Java orienté objet (tower defense, ville 2D) | Java · LibGDX · Gradle · JUnit |
+| **CodeWash** | Reprise d'un jeu existant : registre de dette technique, mesures, plan de traitement, changelog, runbook | JavaScript · Electron |
+| **eTodo** | Application fullstack de gestion de tâches avec authentification | Node.js · Express · JWT · MySQL · Docker |
 | [portfolio](https://github.com/Rayane2L/portfolio) | Mon portfolio : esthétique terminal, pages pré-rendues, serpent 3D (Atheris hispida) modélisé dans Blender et animé en temps réel | React · TypeScript · Tailwind · three.js · Blender |
 | [instagram-followback-checker](https://github.com/Rayane2L/instagram-followback-checker) | Extension navigateur 100 % locale, aucune donnée envoyée (privacy by design), licence MIT | JavaScript |
+| **Séances Team Nitro** | Séances d'athlé lues dans le Google Sheet du coach et envoyées sur WhatsApp | Apps Script |
+| **Tracker Air France** | Suivi en temps réel des avions Air France (stage, 2026) | - |
+| **First Website · Digital Resume · premier portfolio** | CV en ligne modifiable (PHP et base SQL, Docker), CV numérique interactif, premier portfolio (Epitech) | PHP · SQL · HTML · CSS · JavaScript |
+
+### `> ls ./electronique-produit`
+
+| Projet | Ce que j'ai fait | Stack |
+|---|---|---|
+| [Lali-Pochy-Projet-Arduino-PEIP2](https://github.com/MiiiZar/Lali-Pochy-Projet-Arduino-PEIP2) | Voiture pilotée à distance : quatre roues et trappes motorisées, démos de conduite et de livraison (PEIP2, binôme) | Arduino |
+| **Yowl** | Démarche produit complète (recherche, personas, parcours, wireframes, maquettes, pitch), puis MVP avec chat en temps réel | Next.js · FastAPI · Socket.IO |
+| **Écoscore** | Hackathon : score écologique de A à E pour chaque commune française, à partir de données publiques | HTML · CSS · JavaScript |
+
+### `> ls ./modules`
+
+| Module | Contenu | Stack |
+|---|---|---|
+| Piscine web (11 jours) | Bases du web, du shell et des bases de données | HTML · CSS · JavaScript · PHP · SQL · Shell |
+| Wading Pool | Premiers programmes en Python | Python |
+| Bootcamp data (9 jours) | JSON, CSV, SQLite, visualisation et cartes, API Flask, scraping, classification | pandas · Flask · BeautifulSoup · scikit-learn |
+| Bootcamp POO (10 jours) | Héritage, interfaces, exceptions, design patterns, annotations et mini-framework de tests | Java |
+
+<sub>Les projets sans lien sont privés (dépôts Epitech ou personnels) : je peux les présenter en entretien.</sub>
 
 ### `> cat experiences`
 
@@ -67,10 +92,12 @@ fun_fact: je fais de l'électronique et je suis un coureur régulier
 ### `> stack --list`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,python,java,js,ts,nodejs,react,tailwind,mysql,docker,git,grafana,prometheus,threejs,blender&theme=dark" alt="Linux, Kali, Bash, Python, Java, JavaScript, TypeScript, Node.js, React, Tailwind, MySQL, Docker, Git, Grafana, Prometheus, three.js, Blender" />
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash,python,java,js,ts,php,html,css,nodejs,express,react,nextjs,tailwind,fastapi,flask,postgres,mysql,prisma,sklearn,docker,git,grafana,prometheus,electron,threejs,blender,arduino&perline=15&theme=dark" alt="Linux, Kali, Bash, Python, Java, JavaScript, TypeScript, PHP, HTML, CSS, Node.js, Express, React, Next.js, Tailwind, FastAPI, Flask, PostgreSQL, MySQL, Prisma, scikit-learn, Docker, Git, Grafana, Prometheus, Electron, three.js, Blender, Arduino" />
 </p>
 
 **Outils sécu :** Nmap · Burp Suite · Gobuster · Wireshark · Metasploit · John the Ripper · Wazuh · Exegol
+
+**IA et data :** Ollama · n8n · API OpenAI · NLP · pandas · Streamlit · Jupyter
 
 ### `> git log --graph`
 
