@@ -56,7 +56,7 @@ fun_fact: je fais de l'électronique et je suis un coureur régulier
 | **Mog Games** | Launcher commun et jeux 2D en Java orienté objet (tower defense, ville 2D) | Java · LibGDX · Gradle · JUnit |
 | **CodeWash** | Reprise d'un jeu existant : registre de dette technique, mesures, plan de traitement, changelog, runbook | JavaScript · Electron |
 | **eTodo** | Application fullstack de gestion de tâches avec authentification | Node.js · Express · JWT · MySQL · Docker |
-| [portfolio](https://github.com/Rayane2L/portfolio) | Mon portfolio : pages pré-rendues lisibles sans JavaScript, CSP stricte, aucune requête tierce | React · TypeScript · Tailwind · Vite |
+| [portfolio](https://github.com/Rayane2L/portfolio) | Mon portfolio : un massif enneigé en 3D où chaque montagne mène à une page et un alpiniste au contact, modélisé dans Blender ; pages pré-rendues, CSP stricte | React · TypeScript · Tailwind · three.js · Blender |
 | [instagram-followback-checker](https://github.com/Rayane2L/instagram-followback-checker) | Extension navigateur 100 % locale, aucune donnée envoyée (privacy by design), licence MIT | JavaScript |
 | **Séances Team Nitro** | Séances d'athlé lues dans le Google Sheet du coach et envoyées sur WhatsApp | Apps Script |
 | **Tracker Air France** | Suivi en temps réel des avions Air France (stage, 2026) | - |
