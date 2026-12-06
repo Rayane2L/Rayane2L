@@ -6,9 +6,13 @@
 </p>
 
 <p align="center">
-  <a href="https://rayane2l.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/rayane-lali"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rayail06@gmail.com"><img src="https://img.shields.io/badge/E--mail-0C2D6B?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1200&color=DCE8F2&center=true&vCenter=true&width=640&lines=%24+whoami+%E2%86%92+Rayane+LALI;%C3%89tudiant+en+cybers%C3%A9curit%C3%A9+%40+Epitech+Nice;Pentest+%C2%B7+CTF+%C2%B7+D%C3%A9tection+%26+r%C3%A9ponse;En+recherche+de+stage+%2F+alternance" alt="Rayane LALI, étudiant en cybersécurité à Epitech Nice : pentest, CTF, détection et réponse" />
+</p>
+
+<p align="center">
+  <a href="https://rayane2l.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-223851?style=for-the-badge&logo=githubpages&logoColor=DCE8F2&labelColor=0E1728" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/rayane-lali"><img src="https://img.shields.io/badge/LinkedIn-223851?style=for-the-badge&logo=linkedin&logoColor=DCE8F2&labelColor=0E1728" alt="LinkedIn" /></a>
+  <a href="mailto:rayail06@gmail.com"><img src="https://img.shields.io/badge/E--mail-223851?style=for-the-badge&logo=gmail&logoColor=DCE8F2&labelColor=0E1728" alt="E-mail" /></a>
 </p>
 
 ---
@@ -109,5 +113,5 @@ fun_fact: je fais de l'électronique et je suis un coureur régulier
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:0c2d6b,100:0d1117&height=100&section=footer" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:627889,50:223851,100:0d1117&height=100&section=footer" alt="" />
 </p>
