@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source srcset="banner.webp" type="image/webp" />
-    <img src="banner.gif" alt="Rayane LALI, étudiant en cybersécurité @ Epitech Nice" width="100%" />
+    <img src="mountains.mp4" alt="Rayane LALI, étudiant en cybersécurité @ Epitech Nice" width="100%" />
   </picture>
 </p>
 
