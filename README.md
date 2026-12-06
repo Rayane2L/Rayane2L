@@ -19,14 +19,16 @@
 
 ### `> about_me`
 
-```yaml
-name: Rayane LALI
-school: Epitech Nice — Bachelor (2e année)
-focus: [pentest, CTF, détection & réponse, sécurité réseau]
-playing_on: [HackTheBox, CTF Epitech]
-learning: [Active Directory, web exploitation, sécurité des LLM]
-searching: stage et alternance en cybersécurité, autour de Nice (ou remote)
-fun_fact: je fais de l'électronique et je suis un coureur régulier
+```js
+const rayane = {
+  name: "Rayane LALI",
+  school: "Epitech Nice — Bachelor (2e année)",
+  focus: ["pentest", "CTF", "détection & réponse", "sécurité réseau"],
+  playing_on: ["HackTheBox", "CTF Epitech"],
+  learning: ["Active Directory", "web exploitation", "sécurité des LLM"],
+  searching: "stage et alternance en cybersécurité, autour de Nice (ou remote)",
+  fun_fact: "je fais de l'électronique et je suis un coureur régulier",
+};
 ```
 
 ### `> ls ./cyber`
